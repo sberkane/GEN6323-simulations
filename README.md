@@ -2,6 +2,8 @@
 
 **[Ouvrir les laboratoires dans le navigateur](https://sberkane.github.io/GEN6323-simulations/)** · [Voir le guide interactif](https://sberkane.github.io/GEN6323-simulations/chapitre4/interactif/guide.html)
 
+> **Ces laboratoires ont rejoint le [Mobile Robotics eLab](https://sberkane.github.io/mobile-robotics-elab/cours/gen6323.html)**, avec le code Python qui refait chaque résultat. Dès que l'eLab est en ligne, l'accueil et les laboratoires « boucle ouverte » et « interactif » renvoient vers la page correspondante (`elab.js`) ; les pages autonomes et les copies locales restent utilisables telles quelles.
+
 Ressources du cours GEN6323 de Soulaimane Berkane, Université du Québec en Outaouais. Observer un mouvement, modifier un réglage, puis relier les courbes aux équations du cours. L'interface et les guides sont en français.
 
 ## Commencer sans installation
